@@ -9,7 +9,10 @@
 	<exclude-pattern type="relative">^packages/*</exclude-pattern>
 	<exclude-pattern type="relative">^vendor/*</exclude-pattern>
 
-	<rule ref="PronamicWP">
+	<config name="minimum_wp_version" value="6.8"/>
+	<config name="testVersion" value="8.3-"/>
+
+	<rule ref="SolveBeamWP">
 
 	</rule>
 </ruleset>
