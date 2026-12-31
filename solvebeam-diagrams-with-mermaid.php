@@ -11,7 +11,7 @@
  * Plugin Name:       SolveBeam Diagrams with Mermaid
  * Plugin URI:        https://www.solvebeam.com/wordpress/plugins/solvebeam-diagrams-with-mermaid/
  * Description:       A plugin for rendering Mermaid diagrams and visualizations from Mermaid code.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.8
  * Requires PHP:      8.3
  * Author:            SolveBeam

@@ -5,7 +5,7 @@ Tags: solvebeam, mermaid, diagrams, visualization, flowchart
 Requires at least: 6.8
 Tested up to: 7.2
 Requires PHP: 8.3
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -129,6 +129,9 @@ The dependencies of Mermaid listed above are available under their own open
 source licenses, which can be found in their repositories.
 
 == Changelog ==
+
+= 1.0.1 =
+* Fixed diagrams that broke in the block editor when they were saved by users without the `unfiltered_html` capability, such as authors. Existing diagrams are repaired when you open them in the editor.
 
 = 1.0.0 =
 * Initial release.
